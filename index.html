@@ -1024,9 +1024,12 @@
     flex-direction: column;
     gap: 5px;
     cursor: pointer;
-    padding: 6px;
+    padding: 10px;
+    background: none;
+    border: none;
   }
   .hamburger span {
+    transition: transform 0.2s, opacity 0.2s;
     width: 24px;
     height: 2px;
     background: var(--navy);
@@ -1074,6 +1077,43 @@
 
   @media (max-width: 1100px) {
     .info-grid, .info-grid.two, .gallery-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ── OPEN MOBILE MENU ── */
+  @media (max-width: 1100px) {
+    nav.menu-open .nav-links {
+      display: block;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      max-height: calc(100vh - 160px);
+      max-height: calc(100dvh - 160px);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      padding: 12px 24px 24px;
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 12px 40px rgba(13,27,42,0.12);
+    }
+    nav.menu-open .nav-links > li > a { padding: 12px 0; font-size: 1rem; white-space: normal; }
+    nav.menu-open .dropdown {
+      display: block;
+      position: static;
+      min-width: 0;
+      padding: 0 0 8px 16px;
+      border: none;
+      border-radius: 0;
+      box-shadow: none;
+    }
+    nav.menu-open .dropdown h4 { display: none; }
+    nav.menu-open .dropdown a { padding: 10px 0; }
+    nav.menu-open .nav-apply-btn { margin: 12px 0 0; text-align: center; }
+    /* The chat button would cover the end of the menu */
+    nav.menu-open ~ #chat-launcher { visibility: hidden; }
+    nav.menu-open .hamburger span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    nav.menu-open .hamburger span:nth-child(2) { opacity: 0; }
+    nav.menu-open .hamburger span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
   }
 
   /* ── PHONES ── */
@@ -1140,7 +1180,7 @@
   </div>
 
   <!-- Navigation Links -->
-  <ul class="nav-links">
+  <ul class="nav-links" id="nav-links">
     <li><a href="#about">About Us</a>
       <div class="dropdown">
         <h4>About IIIHM</h4>
@@ -1178,7 +1218,7 @@
     <li><a href="#apply" class="nav-apply-btn">Apply Now</a></li>
   </ul>
 
-  <div class="hamburger"><span></span><span></span><span></span></div>
+  <button type="button" class="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
 
   <!-- Right Logo: UEM -->
   <div class="nav-logo-right">
@@ -2739,6 +2779,22 @@ Keep replies concise (3–5 sentences max unless the question needs detail). Use
     nav.style.boxShadow = window.scrollY > 40
       ? '0 4px 30px rgba(13,27,42,0.14)'
       : '0 2px 20px rgba(13,27,42,0.08)';
+  });
+
+  // Mobile menu
+  const menuBtn = document.querySelector('.hamburger');
+  function setMenu(open) {
+    nav.classList.toggle('menu-open', open);
+    menuBtn.setAttribute('aria-expanded', open);
+  }
+  menuBtn.addEventListener('click', () => setMenu(!nav.classList.contains('menu-open')));
+  document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('click', e => { if (!nav.contains(e.target)) setMenu(false); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && nav.classList.contains('menu-open')) {
+      setMenu(false);
+      menuBtn.focus();
+    }
   });
 
   // Hero initial animation
