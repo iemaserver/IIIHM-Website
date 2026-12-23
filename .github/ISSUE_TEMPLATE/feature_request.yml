@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest a new section or a better way for the site to work
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is public. Please leave out private details, such as student records or personal phone numbers.
+  - type: textarea
+    id: need
+    attributes:
+      label: What is the need?
+      description: Who would this help, and what can they not do today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+      description: Add sketches or links to other sites if they help.
+    validations:
+      required: true
+  - type: textarea
+    id: other
+    attributes:
+      label: Other options you thought about

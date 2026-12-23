@@ -1,0 +1,66 @@
+name: Content update
+description: Correct or replace text, figures, dates, contact details, staff details or photos
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is public. Please leave out private details, such as student records or personal phone numbers.
+  - type: dropdown
+    id: section
+    attributes:
+      label: Which part of the site?
+      multiple: true
+      options:
+        - Home (banner and top of page)
+        - About
+        - Mission & Vision
+        - Programs
+        - Admissions / Apply
+        - Why IIIHM
+        - Placements
+        - Memberships & Partnership
+        - Awards
+        - Testimonials
+        - Message from HOD
+        - Campus
+        - Events & Gallery
+        - Leadership
+        - Student Support & FAQs
+        - Contact
+        - Menu or footer
+        - Chat assistant
+        - 404 page
+        - Whole site / not sure
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What does it say now?
+      description: Paste the current text or describe the photo. Leave blank if this is new content.
+  - type: textarea
+    id: new
+    attributes:
+      label: What should it say?
+      description: Give the exact wording. Attach any new photos here.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Who or what confirms this?
+      description: An office, a job title or a link to an official page.
+      placeholder: Admissions office
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Needed by
+      description: Leave blank if there is no deadline.
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Photos and quotes
+      options:
+        - label: If this adds a photo or quote of a person, they have agreed to appear on the site.
