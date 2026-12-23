@@ -711,7 +711,7 @@
   .partners-track {
     display: flex;
     gap: 40px;
-    animation: scrollTrack 25s linear infinite;
+    animation: scrollTrack 50s linear infinite;
     width: max-content;
   }
   @keyframes scrollTrack {
@@ -1049,6 +1049,33 @@
     .footer-bottom { flex-direction: column; text-align: center; }
   }
 
+  /* ── COMPENDIUM SECTIONS ── */
+  .alt-cream { background: var(--cream); }
+  .alt-white { background: var(--white); }
+  .info-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 40px; }
+  .info-grid.two { grid-template-columns: repeat(2, 1fr); }
+  .info-card { background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 28px; }
+  .alt-white .info-card, .why-section .info-card { background: var(--white); }
+  .alt-white .info-card { background: var(--cream); }
+  .info-card h4 { font-family: var(--serif); font-size: 1.2rem; font-weight: 600; color: var(--navy); margin-bottom: 10px; }
+  .info-card p, .info-card li, .faq-item p, .faq-item li { font-size: 0.88rem; color: var(--text-mid); line-height: 1.65; }
+  .info-card ul, .faq-item ul { padding-left: 18px; }
+  .info-note { font-size: 0.82rem; color: var(--text-mid); line-height: 1.6; margin-top: 24px; }
+  .info-note a, .info-card a, .faq-item a { color: var(--navy); }
+  .subhead { font-family: var(--serif); font-size: 1.6rem; font-weight: 600; color: var(--navy); margin-top: 60px; }
+  .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 40px; }
+  .gallery-grid figure { position: relative; border-radius: 12px; overflow: hidden; height: 260px; }
+  .gallery-grid img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .gallery-grid figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 16px 12px; font-size: 0.8rem; color: var(--white); background: linear-gradient(transparent, rgba(13,27,42,0.85)); }
+  .faq-list { margin-top: 24px; max-width: 900px; }
+  .faq-item { background: var(--white); border: 1px solid var(--border); border-radius: 10px; margin-bottom: 12px; padding: 0 22px; }
+  .faq-item summary { cursor: pointer; padding: 18px 0; font-family: var(--serif); font-size: 1.1rem; font-weight: 600; color: var(--navy); }
+  .faq-item p, .faq-item ul { margin-bottom: 18px; }
+
+  @media (max-width: 1100px) {
+    .info-grid, .info-grid.two, .gallery-grid { grid-template-columns: 1fr; }
+  }
+
   /* ── ANIMATIONS ── */
   .fade-in {
     opacity: 0;
@@ -1103,6 +1130,9 @@
         <a href="#leadership">Leadership</a>
         <a href="#about">Accreditations</a>
         <a href="#why">Why IIIHM</a>
+        <a href="#mission">Mission &amp; Vision</a>
+        <a href="#memberships">Memberships &amp; Partnership</a>
+        <a href="#awards">Awards</a>
       </div>
     </li>
     <li><a href="#programs">Programs</a>
@@ -1110,6 +1140,7 @@
         <h4>Undergraduate Programs</h4>
         <a href="#programs">BHMCT – Bachelor of Hotel Management &amp; Catering Technology</a>
         <a href="#programs">BHHA – B.Sc. in Hospitality &amp; Hotel Administration</a>
+        <a href="#admissions">Admissions</a>
       </div>
     </li>
     <li><a href="#campus">Campus Life</a>
@@ -1119,6 +1150,8 @@
         <a href="#campus">Student Activities</a>
         <a href="#campus">Accommodation</a>
         <a href="#campus">Sports &amp; Wellness</a>
+        <a href="#events">Events &amp; Gallery</a>
+        <a href="#support">Student Support &amp; FAQs</a>
       </div>
     </li>
     <li><a href="#placements">Placements</a></li>
@@ -1173,13 +1206,13 @@
 <!-- STATS BAND -->
 <div class="stats-band">
   <div class="stat-item fade-in">
-    <div class="stat-number">37+</div>
-    <div class="stat-label">Years of Excellence</div>
+    <div class="stat-number">1990</div>
+    <div class="stat-label">Academic Excellence Since</div>
   </div>
   <div class="stat-divider"></div>
   <div class="stat-item fade-in">
-    <div class="stat-number">100%</div>
-    <div class="stat-label">Placement Rate</div>
+    <div class="stat-number">98%</div>
+    <div class="stat-label">Placed (2024)</div>
   </div>
   <div class="stat-divider"></div>
   <div class="stat-item fade-in">
@@ -1227,6 +1260,22 @@
         <div style="font-family:var(--serif);font-size:2rem;color:white;font-weight:300;line-height:1;">Kolkata</div>
         <div style="font-size:0.72rem;color:rgba(255,255,255,0.8);letter-spacing:0.08em;">West Bengal, India</div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- MISSION AND VISION -->
+<section id="mission" class="alt-cream">
+  <div class="section-label fade-in">Our Purpose</div>
+  <h2 class="section-title fade-in">Mission &amp; <em>Vision</em></h2>
+  <div class="info-grid two">
+    <div class="info-card fade-in">
+      <h4>Mission</h4>
+      <ul><li>Outcome-based education that pursues excellence, exchange of ideas, innovation, research and entrepreneurship.</li><li>Applying knowledge in real-world situations.</li><li>Developing socially conscious individuals and leaders.</li><li>Continually improving knowledge, skills and attitudes to meet the changing needs of the hospitality industry.</li></ul>
+    </div>
+    <div class="info-card fade-in">
+      <h4>Vision</h4>
+      <p>For the Department of Hotel &amp; Hospitality Management at UEM Kolkata to become a globally recognised centre of excellence in outcome-based education, developing global leaders in the hotel, hospitality, tourism and service industries, creating knowledge in important frontier areas, and inspiring students to contribute to change and community enrichment.</p>
     </div>
   </div>
 </section>
@@ -1332,6 +1381,26 @@
             <td style="padding:14px 20px;text-align:center;color:var(--navy);font-weight:500;border-bottom:1px solid var(--border);">Dual Major Options</td>
           </tr>
           <tr>
+            <td style="padding:14px 20px;border-bottom:1px solid var(--border);color:var(--text-mid);">Eligibility</td>
+            <td style="padding:14px 20px;border-bottom:1px solid var(--border);text-align:center;color:var(--navy);font-weight:500;">10+2</td>
+            <td style="padding:14px 20px;border-bottom:1px solid var(--border);text-align:center;color:var(--navy);font-weight:500;">10+2, any stream</td>
+          </tr>
+          <tr style="background:var(--white);">
+            <td style="padding:14px 20px;border-bottom:1px solid var(--border);color:var(--text-mid);">Admission</td>
+            <td style="padding:14px 20px;border-bottom:1px solid var(--border);text-align:center;color:var(--navy);font-weight:500;">IEMCET</td>
+            <td style="padding:14px 20px;border-bottom:1px solid var(--border);text-align:center;color:var(--navy);font-weight:500;">IEMCET</td>
+          </tr>
+          <tr>
+            <td style="padding:14px 20px;border-bottom:1px solid var(--border);color:var(--text-mid);">Practical Training</td>
+            <td style="padding:14px 20px;border-bottom:1px solid var(--border);text-align:center;color:var(--navy);font-weight:500;">Food Production, F&amp;B Service, Front Office, Accommodation / Housekeeping</td>
+            <td style="padding:14px 20px;border-bottom:1px solid var(--border);text-align:center;color:var(--navy);font-weight:500;">Food Production, F&amp;B Service, Front Office, Accommodation</td>
+          </tr>
+          <tr style="background:var(--white);">
+            <td style="padding:14px 20px;border-bottom:1px solid var(--border);color:var(--text-mid);">Management Subjects</td>
+            <td style="padding:14px 20px;border-bottom:1px solid var(--border);text-align:center;color:var(--navy);font-weight:500;">Sales &amp; Marketing, finance, HR, law, property management, entrepreneurship</td>
+            <td style="padding:14px 20px;border-bottom:1px solid var(--border);text-align:center;color:var(--navy);font-weight:500;">Marketing, finance, HR, law, property management, entrepreneurship</td>
+          </tr>
+          <tr>
             <td style="padding:14px 20px;color:var(--text-mid);border-bottom:1px solid var(--border);">Industry Internship</td>
             <td style="padding:14px 20px;text-align:center;border-bottom:1px solid var(--border);">✅ Yes</td>
             <td style="padding:14px 20px;text-align:center;border-bottom:1px solid var(--border);">✅ Strong Focus</td>
@@ -1345,6 +1414,27 @@
       </table>
     </div>
   </div>
+</section>
+
+<!-- ADMISSIONS -->
+<section id="admissions" class="alt-cream">
+  <div class="section-label fade-in">Admissions</div>
+  <h2 class="section-title fade-in">How to <em>Apply</em></h2>
+  <div class="info-grid">
+    <div class="info-card fade-in">
+      <h4>Apply</h4>
+      <p>Applications can be completed online or offline for BHMCT and BHHA.</p>
+    </div>
+    <div class="info-card fade-in">
+      <h4>Assessment</h4>
+      <ul><li>IEMCET</li><li>Academic merit</li><li>Entrance-test performance</li><li>Communication skills, assessed at interview</li></ul>
+    </div>
+    <div class="info-card fade-in">
+      <h4>Eligibility</h4>
+      <p>10+2 (any stream for BHHA). Confirm current marks, age rules, documents and fees with the admissions office.</p>
+    </div>
+  </div>
+  <p class="info-note fade-in">Admissions helpline: <a href="tel:+919903200520">+91 99032 00520</a> &nbsp;|&nbsp; <a href="mailto:admissions@iiihm.in">admissions@iiihm.in</a></p>
 </section>
 
 <!-- WHY IIIHM -->
@@ -1407,6 +1497,34 @@
       </div>
     </div>
   </div>
+
+  <h3 class="subhead fade-in">More at IIIHM</h3>
+  <div class="info-grid">
+    <div class="info-card fade-in">
+      <h4>Future-Ready Syllabus</h4>
+      <p>AI, IoT, Machine Learning and Digital Marketing are part of the syllabus.</p>
+    </div>
+    <div class="info-card fade-in">
+      <h4>French Language Lab</h4>
+      <p>A French foreign-language laboratory, free of cost.</p>
+    </div>
+    <div class="info-card fade-in">
+      <h4>Competitive Exam Coaching</h4>
+      <p>Free preparation for government examinations such as Railways and Banking in semesters 1–6, under SDP and ESP.</p>
+    </div>
+    <div class="info-card fade-in">
+      <h4>Industry Sessions</h4>
+      <p>Guest sessions with hospitality leaders and HR professionals from five-star properties.</p>
+    </div>
+    <div class="info-card fade-in">
+      <h4>Student-Run Restaurant</h4>
+      <p>Students learn budgeting, procurement, menu planning and revenue generation by running a food outlet.</p>
+    </div>
+    <div class="info-card fade-in">
+      <h4>Competitions &amp; Global Exposure</h4>
+      <p>Culinary and mixology competitions on campus, and links with foreign universities and industries.</p>
+    </div>
+  </div>
 </section>
 
 <!-- INDUSTRY PARTNERS (PLACEMENTS) -->
@@ -1422,7 +1540,7 @@
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
         <div style="text-align:center;padding:18px;background:rgba(184,148,63,0.1);border-radius:10px;border:1px solid rgba(184,148,63,0.2);">
           <div style="font-family:var(--serif);font-size:2rem;color:var(--gold-light);">98%</div>
-          <div style="font-size:0.72rem;color:rgba(255,255,255,0.5);letter-spacing:0.08em;text-transform:uppercase;margin-top:4px;">Placed</div>
+          <div style="font-size:0.72rem;color:rgba(255,255,255,0.5);letter-spacing:0.08em;text-transform:uppercase;margin-top:4px;">Placed (2024)</div>
         </div>
         <div style="text-align:center;padding:18px;background:rgba(184,148,63,0.1);border-radius:10px;border:1px solid rgba(184,148,63,0.2);">
           <div style="font-family:var(--serif);font-size:2rem;color:var(--gold-light);">200+</div>
@@ -1455,6 +1573,18 @@
       <div class="partner-chip">Four Seasons</div>
       <div class="partner-chip">Leela Hotels</div>
       <div class="partner-chip">Westin Hotels</div>
+      <div class="partner-chip">Novotel</div>
+      <div class="partner-chip">Conrad</div>
+      <div class="partner-chip">Sarovar Hotels</div>
+      <div class="partner-chip">Sayaji Hotels</div>
+      <div class="partner-chip">The Deltin</div>
+      <div class="partner-chip">Vedic Village</div>
+      <div class="partner-chip">Quess Corp</div>
+      <div class="partner-chip">Reliance Retail / JioMart</div>
+      <div class="partner-chip">Tech Mahindra</div>
+      <div class="partner-chip">IndiGo</div>
+      <div class="partner-chip">TajSATS</div>
+      <div class="partner-chip">3S Travel Network</div>
       <!-- Duplicate for seamless loop -->
       <div class="partner-chip">Taj Hotels & Resorts</div>
       <div class="partner-chip">Marriott International</div>
@@ -1468,6 +1598,73 @@
       <div class="partner-chip">Four Seasons</div>
       <div class="partner-chip">Leela Hotels</div>
       <div class="partner-chip">Westin Hotels</div>
+      <div class="partner-chip">Novotel</div>
+      <div class="partner-chip">Conrad</div>
+      <div class="partner-chip">Sarovar Hotels</div>
+      <div class="partner-chip">Sayaji Hotels</div>
+      <div class="partner-chip">The Deltin</div>
+      <div class="partner-chip">Vedic Village</div>
+      <div class="partner-chip">Quess Corp</div>
+      <div class="partner-chip">Reliance Retail / JioMart</div>
+      <div class="partner-chip">Tech Mahindra</div>
+      <div class="partner-chip">IndiGo</div>
+      <div class="partner-chip">TajSATS</div>
+      <div class="partner-chip">3S Travel Network</div>
+    </div>
+  </div>
+  <p class="info-note fade-in">Placement support includes industry partnerships, career services and intensive pre-placement training.<br>
+  Placement enquiries: Mr. Sanjoy Gupta &nbsp;|&nbsp; <a href="tel:+919083819023">+91 90838 19023</a> &nbsp;|&nbsp; <a href="mailto:sanjoy.gupta@uem.edu.in">sanjoy.gupta@uem.edu.in</a></p>
+</section>
+
+<!-- MEMBERSHIPS AND PARTNERSHIP -->
+<section id="memberships" class="alt-cream">
+  <div class="section-label fade-in">Affiliations</div>
+  <h2 class="section-title fade-in">Memberships &amp; <em>Partnership</em></h2>
+  <div class="info-grid two">
+    <div class="info-card fade-in">
+      <h4>Professional Memberships</h4>
+      <p>IIIHM Kolkata is a member of:</p><ul><li>Indian Culinary Forum (ICF)</li><li>Hotel &amp; Restaurant Association for Eastern India (HRAEI)</li></ul>
+    </div>
+    <div class="info-card fade-in">
+      <h4>Udaan Management Academy</h4>
+      <p>IIIHM signed a Memorandum of Understanding with Udaan Management Academy (UMA) on 24 April 2024 to create international internship and placement opportunities, in connection with Prof. (Dr.) Satyajit Chakrabarti, Pro-Vice Chancellor, UEMK, and Dr. Aditya Arun Udani, Director, UMA.</p>
+    </div>
+  </div>
+</section>
+
+<!-- AWARDS -->
+<section id="awards" class="alt-white">
+  <div class="section-label fade-in">Recognition</div>
+  <h2 class="section-title fade-in">IEM–UEM Group <em>Awards</em></h2>
+  <p class="section-body fade-in">Recent awards received by the IEM–UEM Group and UEM Kolkata, of which IIIHM is a part.</p>
+  <div class="info-grid">
+    <div class="info-card fade-in">
+      <h4>Assocham</h4>
+      <p>Best Private University of the Year, for Education 5.0. 19 July 2024.</p>
+    </div>
+    <div class="info-card fade-in">
+      <h4>World Education Congress</h4>
+      <p>Best Institution Overall and Skill Development Leadership Awards. 11 July 2024.</p>
+    </div>
+    <div class="info-card fade-in">
+      <h4>News18 Bangla</h4>
+      <p>Education Eminence Award 2024 for excellence in placements.</p>
+    </div>
+    <div class="info-card fade-in">
+      <h4>Times Now</h4>
+      <p>Business Excellence Awards 2024, in awards relating to West Bengal and Eastern India.</p>
+    </div>
+    <div class="info-card fade-in">
+      <h4>News18 Bihar &amp; Jharkhand</h4>
+      <p>Best University recognition. 22 June 2024.</p>
+    </div>
+    <div class="info-card fade-in">
+      <h4>Zee 24 Ghanta</h4>
+      <p>Excellence in Placements, Education Excellence 2024.</p>
+    </div>
+    <div class="info-card fade-in">
+      <h4>ABP Ananda</h4>
+      <p>Shiksha Samman Award 2024: Outstanding Institute for Engineering and Management Placements.</p>
     </div>
   </div>
 </section>
@@ -1610,8 +1807,8 @@
         <div class="campus-feature fade-in">
           <div class="feature-icon">🏨</div>
           <div>
-            <h4>Mock Hotel Floor</h4>
-            <p>A fully functional mock hotel room floor for front office, housekeeping, and guest service simulations.</p>
+            <h4>Advanced Accommodation Lab</h4>
+            <p>A simulated hotel-room environment for room setup, cleaning, housekeeping amenities and guest-service practice.</p>
           </div>
         </div>
         <div class="campus-feature fade-in">
@@ -1629,6 +1826,62 @@
           </div>
         </div>
       </div>
+    </div>
+  </div>
+
+  <h3 class="subhead fade-in">More Learning Facilities</h3>
+  <div class="info-grid">
+    <div class="info-card fade-in">
+      <h4>Advanced Front Office Lab</h4>
+      <p>Reception desk and computers for check-in, check-out and reservation procedures.</p>
+    </div>
+    <div class="info-card fade-in">
+      <h4>Training Restaurant</h4>
+      <p>Tables, chairs and a beverage area for service, order-taking, beverage management and presentation.</p>
+    </div>
+    <div class="info-card fade-in">
+      <h4>Neerja Bhanot Aviation Lab</h4>
+      <p>Specialised aviation studies and training, including safety, security and management.</p>
+    </div>
+    <div class="info-card fade-in">
+      <h4>Computer Lab</h4>
+      <p>Hospitality management software and industry-specific systems.</p>
+    </div>
+    <div class="info-card fade-in">
+      <h4>ICT-Enabled Classrooms</h4>
+      <p>Audio-visual aids for teaching and discussion.</p>
+    </div>
+    <div class="info-card fade-in">
+      <h4>Seminar Halls &amp; Auditoriums</h4>
+      <p>Workshops, seminars and guest lectures.</p>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS AND GALLERY -->
+<section id="events" class="alt-white">
+  <div class="section-label fade-in">Life Beyond the Classroom</div>
+  <h2 class="section-title fade-in">Events &amp; <em>Gallery</em></h2>
+  <div class="gallery-grid fade-in">
+    <figure><img src="images/Home1.jpeg" alt="Students and faculty at the placement wall" loading="lazy"><figcaption>Students and faculty at the placement wall</figcaption></figure>
+    <figure><img src="images/Infrastructure.JPG" alt="Beverage service practical" loading="lazy"><figcaption>Beverage service practical</figcaption></figure>
+    <figure><img src="images/Placement.jpeg" alt="Aviation students" loading="lazy"><figcaption>Aviation students</figcaption></figure>
+    <figure><img src="images/Home2.jpg" alt="Global Immersion Program, December 2025" loading="lazy"><figcaption>Global Immersion Program, December 2025</figcaption></figure>
+    <figure><img src="images/Home3.jpg" alt="Academic visit to the Asian Institute of Technology" loading="lazy"><figcaption>Academic visit to the Asian Institute of Technology</figcaption></figure>
+    <figure><img src="images/Home4.jpg" alt="Students at the Asian Institute of Technology" loading="lazy"><figcaption>Students at the Asian Institute of Technology</figcaption></figure>
+  </div>
+  <div class="info-grid">
+    <div class="info-card fade-in">
+      <h4>On Campus</h4>
+      <ul><li>Food &amp; Beverage Service practicals and FoodCaFiesta</li><li>Mocktail workshops and student events</li><li>Culinary and mixology competitions</li></ul>
+    </div>
+    <div class="info-card fade-in">
+      <h4>Industry Exposure</h4>
+      <ul><li>Microbrewery visits to The Grid Caldera Brewery: beer production, licensing and safety</li><li>Guest lectures by hospitality, airline and learning-and-development professionals</li><li>Aviation sessions and talks by airline professionals</li></ul>
+    </div>
+    <div class="info-card fade-in">
+      <h4>Global &amp; Alumni</h4>
+      <ul><li>Alumni meet in Sydney, Australia, 31 May 2024</li><li>Study Abroad Programme activity</li><li>Academic visits and lectures with international institutions</li></ul>
     </div>
   </div>
 </section>
@@ -1650,7 +1903,7 @@
              style="width: 100%; height: 200px; object-fit: cover;"></div>
       <div class="leader-info">
         <strong>Prof. Koustav Bose</strong>
-        <span>Head of Department &amp; Principal</span>
+        <span>Assistant Professor &amp; Head of Department</span>
       </div>
     </div>
 	
@@ -1660,7 +1913,7 @@
              style="width: 100%; height: 200px; object-fit: cover;"></div>
       <div class="leader-info">
         <strong>Prof. Suman Barman</strong>
-        <span>Director – Culinary Studies</span>
+        <span>Assistant Professor &amp; Assistant Head of Department</span>
       </div>
     </div>
 	
@@ -1684,7 +1937,7 @@
       <div class="leader-info"></div>
       <div class="leader-info">
         <strong>Chef Soumik Bhattacharya</strong>
-        <span>Assistant Professor | Hospitality Management | Chef & Culinary Arts </span>
+        <span>Chef &amp; Lecturer | Hospitality Management | Chef & Culinary Arts </span>
       </div>
     </div>
   </div>
@@ -1708,7 +1961,7 @@
       <div class="leader-info"></div>
       <div class="leader-info">
         <strong>Prof. Pooja Tandon</strong>
-        <span>Assistant Professor | Hospitality, Aviation & Tourism</span>
+        <span>Aviation Trainer | Hospitality, Aviation & Tourism</span>
       </div>
     </div>
 	
@@ -1719,8 +1972,8 @@
              style="width: 100%; height: 200px; object-fit: cover;"></div>
       <div class="leader-info"></div>
       <div class="leader-info">
-        <strong>Prof. Anurag Banerjee</strong>
-        <span>Assistant Professor | Marketing Management</span>
+        <strong>Mr. Anurag Banerjee</strong>
+        <span>Intern | BHM Department</span>
       </div>
     </div>
     <div class="leader-card fade-in">
@@ -1734,8 +1987,30 @@
         <span>Assistant Professor | Hospitality, Travel & Tourism</span>
       </div>
     </div>
+    <div class="leader-card fade-in">
+      <div class="leader-photo" style="font-family:var(--serif);color:var(--gold-light);">AD</div>
+      <div class="leader-info">
+        <strong>Prof. Anusua Dutta Roy</strong>
+        <span>Assistant Professor | BHM Department</span>
+      </div>
+    </div>
   </div>
   <br />
+</section>
+
+<!-- STUDENT SUPPORT -->
+<section id="support" class="alt-cream">
+  <div class="section-label fade-in">Student Support</div>
+  <h2 class="section-title fade-in">Support &amp; <em>FAQs</em></h2>
+  <div class="faq-list fade-in">
+    <details class="faq-item"><summary>Are scholarships available?</summary><p>Yes. ₹25 crores has been awarded in scholarships. Schemes may vary and are typically awarded to underprivileged students. Confirm eligibility, amount and how to apply with the admissions office.</p></details>
+    <details class="faq-item"><summary>Is there a hostel?</summary><p>Separate hostels for boys and girls are available.</p></details>
+    <details class="faq-item"><summary>Are there paid internships?</summary><p>Paid internships and earn-while-you-learn opportunities may be available through vocational and industrial training in five-star properties and travel and tourism companies.</p></details>
+    <details class="faq-item"><summary>Is international placement possible?</summary><p>Opportunities may be available through international hotel chains, cruise lines and other hospitality organisations. Placement abroad is not guaranteed.</p></details>
+    <details class="faq-item"><summary>Can students try entrepreneurship?</summary><p>Yes. A student-operated food outlet on campus offers a learning-and-earning opportunity.</p></details>
+    <details class="faq-item"><summary>What are the course fees?</summary><p>Contact the admissions office at <a href="mailto:admissions@iiihm.in">admissions@iiihm.in</a> for the current fee structure.</p></details>
+    <details class="faq-item"><summary>Student rules and regulations (summary)</summary><ul><li>Follow university and institute rules, behave respectfully and protect campus resources.</li><li>Wear the prescribed uniform, footwear and name plate, and meet grooming standards, for theory and practical classes.</li><li>Carry your identity card on campus and show it when asked.</li><li>Attend academic activities and get permission for any absence.</li><li>Institute working hours are 9:00 a.m. to 5:30 p.m., five days a week.</li><li>Mobile-phone use is restricted during working hours and in lecture halls, laboratories and the library.</li><li>Smoking and drinking are prohibited on university premises.</li><li>Fees are due before each semester; late payment may incur penalties. A no-dues (NOC) clearance is needed before term-end examinations.</li><li>Check notice boards and the website for notices, schedules and examination information.</li></ul></details>
+  </div>
 </section>
 
 <!-- CTA BAND -->
@@ -1763,21 +2038,21 @@
           <div style="width:42px;height:42px;background:var(--gold-pale);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0;">📍</div>
           <div>
             <div style="font-weight:600;color:var(--navy);font-size:0.9rem;">Address</div>
-            <div style="color:var(--text-mid);font-size:0.85rem;">IEM Campus, Sector V, Salt Lake, Kolkata – 700091, West Bengal, India</div>
+            <div style="color:var(--text-mid);font-size:0.85rem;">Plot No. J-1/1, Block EP &amp; GP, Sector-V, Salt Lake, Kolkata – 700091, West Bengal, India</div>
           </div>
         </div>
         <div style="display:flex;gap:14px;align-items:center;">
           <div style="width:42px;height:42px;background:var(--gold-pale);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0;">📞</div>
           <div>
             <div style="font-weight:600;color:var(--navy);font-size:0.9rem;">Phone</div>
-            <div style="color:var(--text-mid);font-size:0.85rem;">+91 33 2337 XXXX</div>
+            <div style="color:var(--text-mid);font-size:0.85rem;">Admissions: <a href="tel:+919903200520" style="color:inherit;">+91 99032 00520</a> &nbsp;|&nbsp; <a href="tel:+919990374209" style="color:inherit;">+91 99903 74209</a><br>Placements (Mr. Sanjoy Gupta): <a href="tel:+919083819023" style="color:inherit;">+91 90838 19023</a></div>
           </div>
         </div>
         <div style="display:flex;gap:14px;align-items:center;">
           <div style="width:42px;height:42px;background:var(--gold-pale);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0;">✉️</div>
           <div>
             <div style="font-weight:600;color:var(--navy);font-size:0.9rem;">Email</div>
-            <div style="color:var(--text-mid);font-size:0.85rem;">admissions@iiihm.edu.in</div>
+            <div style="color:var(--text-mid);font-size:0.85rem;"><a href="mailto:admissions@iiihm.in" style="color:inherit;">admissions@iiihm.in</a><br><a href="mailto:sanjoy.gupta@uem.edu.in" style="color:inherit;">sanjoy.gupta@uem.edu.in</a></div>
           </div>
         </div>
       </div>
@@ -1837,6 +2112,8 @@
         <li><a href="#campus">Campus Life</a></li>
         <li><a href="#leadership">Leadership</a></li>
         <li><a href="#placements">Placements</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#events">Events &amp; Gallery</a></li>
       </ul>
     </div>
 
@@ -1844,7 +2121,8 @@
       <h5>Support</h5>
       <ul>
         <li><a href="#contact">Contact Us</a></li>
-        <li><a href="#apply">Admissions</a></li>
+        <li><a href="#admissions">Admissions</a></li>
+        <li><a href="#support">Student Support &amp; FAQs</a></li>
         <li><a href="#">Privacy Policy</a></li>
         <li><a href="#">Terms &amp; Conditions</a></li>
         <li><a href="#">Accreditations</a></li>
@@ -1853,7 +2131,7 @@
   </div>
 
   <div class="footer-bottom">
-    <p>IEM Campus, Sector V, Salt Lake, Kolkata – 700091 &nbsp;|&nbsp; © 2025 IIIHM – IEM's International Institute of Hotel Management. All Rights Reserved.</p>
+    <p>Plot No. J-1/1, Block EP &amp; GP, Sector-V, Salt Lake, Kolkata – 700091 &nbsp;|&nbsp; © 2025 IIIHM – IEM's International Institute of Hotel Management. All Rights Reserved.</p>
     <div class="footer-logos">
       <div class="footer-logo-box">IIIHM</div>
       <div style="font-size:0.7rem;color:rgba(255,255,255,0.3);">×</div>
@@ -2255,15 +2533,18 @@ Key Information:
   1. BHMCT – Bachelor of Hotel Management & Catering Technology: 4-year honours degree focusing on hotel operations, catering science, food production, front office, F&B management, and hospitality business.
   2. BHHA – B.Sc. in Hospitality & Hotel Administration: 4-year programme with dual major options and strong industry exposure, combining hospitality management with hotel administration.
 - UEM (University of Engineering & Management) is the affiliated university.
-- Campus is at IEM Campus, Sector V, Salt Lake, Kolkata – 700091.
-- IIIHM has 25+ years of excellence, 98% placement rate, 200+ industry partners, and 5000+ alumni.
+- Campus is at Plot No. J-1/1, Block EP & GP, Sector-V, Salt Lake, Kolkata – 700091.
+- IIIHM states academic excellence since 1990, 98% placed (2024), 200+ industry partners, and 5000+ alumni.
 - Industry placement partners include: Taj Hotels, Marriott, Oberoi, ITC Hotels, Hyatt, Hilton, Accor, Radisson, InterContinental, Four Seasons, Leela Hotels.
-- Facilities: Professional kitchen labs, mock hotel floor, hospitality library, industry connect hub.
-- HOD: Prof. Dr. Aritra Ghosh (Ph.D., 25+ years in hospitality education).
+- Facilities: food production, accommodation and front office labs, training restaurant, Neerja Bhanot Aviation Lab, computer lab, ICT classrooms, library, seminar halls, separate hostels for boys and girls.
+- Admission: apply online or offline; IEMCET, academic merit, entrance test and interview. Eligibility is 10+2 (any stream for BHHA).
+- Also offered: AI, IoT, Machine Learning and Digital Marketing in the syllabus, a free French language lab, free government-exam coaching in semesters 1–6, a student-run restaurant.
+- Placement enquiries: Mr. Sanjoy Gupta, +91 90838 19023, sanjoy.gupta@uem.edu.in.
+- Head of Department: Prof. Koustav Bose, Assistant Professor.
 - Admissions are open for 2025–26 batch.
-- Contact: admissions@iiihm.edu.in
+- Contact: admissions@iiihm.in, +91 99032 00520.
 
-Keep replies concise (3–5 sentences max unless the question needs detail). Use friendly, professional language. If unsure of specific fee/date details, suggest contacting admissions directly at admissions@iiihm.edu.in.`;
+Keep replies concise (3–5 sentences max unless the question needs detail). Use friendly, professional language. If unsure of specific fee/date details, suggest contacting admissions directly at admissions@iiihm.in.`;
 
   // ── TOGGLE CHAT ──
   function toggleChat() {
@@ -2377,11 +2658,11 @@ Keep replies concise (3–5 sentences max unless the question needs detail). Use
         conversationHistory.push({ role: 'assistant', content: data.content[0].text });
         appendBotMsg(reply);
       } else {
-        appendBotMsg("I'm sorry, I couldn't generate a response. Please try again or contact us at <strong>admissions@iiihm.edu.in</strong>.");
+        appendBotMsg("I'm sorry, I couldn't generate a response. Please try again or contact us at <strong>admissions@iiihm.in</strong>.");
       }
     } catch (err) {
       hideTyping();
-      appendBotMsg("Oops! Something went wrong. Please reach us directly at <strong>admissions@iiihm.edu.in</strong> or call our admissions office.");
+      appendBotMsg("Oops! Something went wrong. Please reach us directly at <strong>admissions@iiihm.in</strong> or call our admissions office.");
     }
 
     isTyping = false;
