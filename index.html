@@ -1076,6 +1076,25 @@
     .info-grid, .info-grid.two, .gallery-grid { grid-template-columns: 1fr; }
   }
 
+  /* ── PHONES ── */
+  @media (max-width: 768px) {
+    nav { padding: 0 16px; gap: 12px; }
+    .nav-logo-left, .nav-logo-right { min-width: 0; }
+    .nav-logo-left .logo { flex-shrink: 0; }
+    .nav-logo-left .logo img { width: 64px !important; height: 64px !important; object-fit: contain !important; }
+    .nav-logo-right .logo-img { max-width: 80px; object-fit: contain; }
+    /* !important overrides the inline styles on these elements */
+    #hod-message, #contact { padding: 60px 28px !important; }
+    .split-grid { grid-template-columns: minmax(0, 1fr) !important; gap: 48px !important; }
+    /* Keep the "25+ Years" badge clear of the text above it */
+    #hod-message .split-grid { gap: 72px !important; }
+    #hod-message .split-grid > div:first-child > div:last-child { bottom: -40px !important; }
+    .partners-intro { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 480px) {
+    .logo-text-block .sub { display: none; }
+  }
+
   /* ── ANIMATIONS ── */
   .fade-in {
     opacity: 0;
@@ -1095,7 +1114,7 @@
 
 <!-- ANNOUNCEMENT BAR -->
 <div class="announce-bar">
-  📢 Admissions Open for 2025–26 — BHMCT &amp; BHHA Programs &nbsp;|&nbsp;
+  📢 Admissions Open for 2027–28 — BHMCT &amp; BHHA Programs &nbsp;|&nbsp;
   <a href="#apply">Apply Now →</a>
 </div>
 
@@ -1194,7 +1213,7 @@
     <p>IIIHM blends world-class hospitality education with real-world industry immersion — preparing you to lead, innovate, and excel in the global hospitality ecosystem.</p>
     <div class="hero-btns">
       <a href="#programs" class="btn-primary">Explore Programs ↓</a>
-      <a href="#apply" class="btn-outline">Apply for 2025–26</a>
+      <a href="#apply" class="btn-outline">Apply for 2027–28</a>
     </div>
   </div>
   <div class="hero-scroll">
@@ -1229,7 +1248,7 @@
 <!-- ABOUT SECTION -->
 <section id="about" style="background: var(--white);">
   <div class="section-label fade-in">Education, Designed the IIIHM Way</div>
-  <div style="display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;">
+  <div class="split-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;">
     <div>
       <h2 class="section-title fade-in">We Are <em>Liberal Hospitality</em> Education.</h2>
       <p class="section-body fade-in" style="margin-bottom:24px;">
@@ -1713,7 +1732,7 @@
 
 <!-- MESSAGE FROM HOD -->
 <section id="hod-message" style="background:var(--cream);padding:90px 80px;">
-  <div style="display:grid;grid-template-columns:1fr 2fr;gap:70px;align-items:center;max-width:1200px;margin:0 auto;">
+  <div class="split-grid" style="display:grid;grid-template-columns:1fr 2fr;gap:70px;align-items:center;max-width:1200px;margin:0 auto;">
 
     <!-- HOD Portrait Side -->
     <div style="position:relative;" class="fade-in">
@@ -2016,7 +2035,7 @@
 <!-- CTA BAND -->
 <section id="apply" class="cta-band fade-in">
   <div style="position:relative;z-index:1;">
-    <div class="section-label" style="justify-content:center;color:var(--gold-light);">Admissions 2025–26</div>
+    <div class="section-label" style="justify-content:center;color:var(--gold-light);">Admissions 2027–28</div>
     <h2 class="section-title" style="color:var(--white);text-align:center;">Begin Your Journey <em>Today</em></h2>
     <p>Applications for both BHMCT and BHHA programmes are open. Seats are limited. Take the first step towards a remarkable career in hospitality.</p>
     <div class="cta-btns">
@@ -2028,7 +2047,7 @@
 
 <!-- CONTACT SECTION -->
 <section id="contact" style="background:var(--cream);padding:80px;">
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;">
+  <div class="split-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;">
     <div>
       <div class="section-label fade-in">Get In Touch</div>
       <h2 class="section-title fade-in">We'd Love to <em>Hear from You</em></h2>
@@ -2131,7 +2150,7 @@
   </div>
 
   <div class="footer-bottom">
-    <p>Plot No. J-1/1, Block EP &amp; GP, Sector-V, Salt Lake, Kolkata – 700091 &nbsp;|&nbsp; © 2025 IIIHM – IEM's International Institute of Hotel Management. All Rights Reserved.</p>
+    <p>Plot No. J-1/1, Block EP &amp; GP, Sector-V, Salt Lake, Kolkata – 700091 &nbsp;|&nbsp; © <span id="footer-year">2026</span> IIIHM – IEM's International Institute of Hotel Management. All Rights Reserved.</p>
     <div class="footer-logos">
       <div class="footer-logo-box">IIIHM</div>
       <div style="font-size:0.7rem;color:rgba(255,255,255,0.3);">×</div>
@@ -2541,7 +2560,7 @@ Key Information:
 - Also offered: AI, IoT, Machine Learning and Digital Marketing in the syllabus, a free French language lab, free government-exam coaching in semesters 1–6, a student-run restaurant.
 - Placement enquiries: Mr. Sanjoy Gupta, +91 90838 19023, sanjoy.gupta@uem.edu.in.
 - Head of Department: Prof. Koustav Bose, Assistant Professor.
-- Admissions are open for 2025–26 batch.
+- Admissions are open for 2027–28 batch.
 - Contact: admissions@iiihm.in, +91 99032 00520.
 
 Keep replies concise (3–5 sentences max unless the question needs detail). Use friendly, professional language. If unsure of specific fee/date details, suggest contacting admissions directly at admissions@iiihm.in.`;
@@ -2710,6 +2729,9 @@ Keep replies concise (3–5 sentences max unless the question needs detail). Use
       }
     });
   });
+
+  // Keep the footer year current
+  document.getElementById('footer-year').textContent = new Date().getFullYear();
 
   // Sticky nav shadow on scroll
   const nav = document.querySelector('nav');
