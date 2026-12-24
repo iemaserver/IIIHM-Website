@@ -1135,6 +1135,92 @@
     .logo-text-block .sub { display: none; }
   }
 
+  /* ── RESPONSIVE LAYOUT ── */
+  /* The hero grows with its text, so the top is never cut off */
+  .hero { height: auto; min-height: max(600px, 92vh); }
+  .hero-content { padding-top: 64px; }
+  /* The divider elements took grid cells and wrapped the figures */
+  .stat-divider { display: none; }
+  .stat-item ~ .stat-item { border-left: 1px solid rgba(184,148,63,0.3); }
+
+  /* Small laptops: make room for the full menu */
+  @media (min-width: 1101px) and (max-width: 1280px) {
+    nav { padding: 0 24px; }
+    .nav-logo-left, .nav-logo-right { min-width: 0; }
+    .logo-text-block .sub { display: none; }
+    .nav-links > li > a { padding: 8px 10px; }
+  }
+
+  /* Tablets */
+  @media (max-width: 1100px) {
+    .stat-item ~ .stat-item { border-left: none; }
+    .hero { min-height: max(560px, min(88vh, 720px)); }
+    .info-grid, .info-grid.two, .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .leadership-grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+    .leader-photo img { object-position: center top; }
+    .why-visual, .campus-visual { width: 100%; max-width: 640px; margin: 0 auto; }
+    .footer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+    .footer-brand { grid-column: 1 / -1; }
+  }
+  @media (min-width: 901px) and (max-width: 1100px) {
+    .programs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  /* Phones. !important overrides inline styles */
+  @media (max-width: 768px) {
+    section { padding: 56px 20px; }
+    #hod-message, #contact { padding: 56px 20px !important; }
+    .section-header-flex { margin-bottom: 32px; }
+
+    .hero-content { padding: 48px 20px; }
+    .hero-scroll { display: none; }
+    .hero-btns a { flex: 1 1 200px; justify-content: center; }
+
+    .stats-band { padding: 40px 20px; gap: 28px 16px; }
+    .stat-number { font-size: 2.4rem; }
+
+    .info-grid, .info-grid.two, .gallery-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    .info-card { padding: 22px; }
+    .subhead { margin-top: 44px; }
+    .gallery-grid figure { height: 220px; }
+
+    .program-table-box { padding: 20px 10px !important; }
+    .program-table-box table { font-size: 0.78rem !important; }
+    .program-table-box table, .program-table-box thead, .program-table-box tbody { display: block; }
+    .program-table-box tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .program-table-box th, .program-table-box td { padding: 10px 6px !important; overflow-wrap: break-word; }
+    .program-table-box th { text-align: center !important; border-radius: 0 !important; }
+    .program-table-box th:first-child { display: none; }
+    .program-table-box td:first-child { grid-column: 1 / -1; padding-bottom: 0 !important; border-bottom: none !important; text-align: left; font-weight: 600; }
+
+    .why-visual { height: 340px; }
+    .why-img-main { height: 270px; font-size: 4rem; }
+    .why-img-accent { height: 150px; }
+    .why-img-accent .acc-num { font-size: 2.2rem; }
+    .why-gold-bar { display: none; }
+    .reason-item { padding: 12px 0; }
+    .campus-visual { grid-template-rows: 150px 120px; }
+
+    .placement-card { padding: 22px !important; min-width: 0; }
+    .placement-card > div:last-child { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+    .testimonial-card { padding: 24px; }
+    .enquiry-card { padding: 22px !important; }
+    /* 16px stops iOS zooming in when a field is tapped */
+    #contact input, #contact select, #contact textarea, #chat-input { font-size: 16px !important; }
+
+    .cta-band { padding: 56px 20px; }
+    .cta-band::before { font-size: 8rem; }
+
+    .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    /* Room below the last line for the chat button */
+    footer { padding: 48px 20px 96px; }
+  }
+
+  @media (max-width: 600px) {
+    .leadership-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px; }
+    .leader-info { padding: 14px 12px; }
+  }
+
   /* ── ANIMATIONS ── */
   .fade-in {
     opacity: 0;
@@ -1303,18 +1389,8 @@
       </div>
     </div>
     <div style="position:relative;">
-      
-	   
-   
-	  <img src="images/Room1.JPG" 
-             style="width: 100%; height: 400px; object-fit: cover;"></div>
-     
-            
-	 
-      </div>
-    </div>
-	  
-	  </div>
+      <img src="images/Room1.JPG" alt=""
+           style="display:block;width:100%;height:400px;object-fit:cover;">
       <div style="position:absolute;bottom:-20px;left:-20px;background:var(--gold);border-radius:12px;padding:24px 28px;box-shadow:0 16px 40px rgba(184,148,63,0.3);">
         <div style="font-family:var(--serif);font-size:2rem;color:white;font-weight:300;line-height:1;">Kolkata</div>
         <div style="font-size:0.72rem;color:rgba(255,255,255,0.8);letter-spacing:0.08em;">West Bengal, India</div>
@@ -1412,7 +1488,7 @@
   </div>
 
   <!-- Program Comparison Table -->
-  <div style="margin-top:50px;background:var(--cream);border-radius:16px;padding:40px;border:1px solid var(--border);" class="fade-in">
+  <div style="margin-top:50px;background:var(--cream);border-radius:16px;padding:40px;border:1px solid var(--border);" class="program-table-box fade-in">
     <h3 style="font-family:var(--serif);font-size:1.5rem;color:var(--navy);margin-bottom:28px;text-align:center;">Program at a Glance</h3>
     <div style="overflow-x:auto;">
       <table style="width:100%;border-collapse:collapse;font-size:0.9rem;">
@@ -1606,7 +1682,7 @@
       <h2 class="section-title fade-in">Placed at the <em>World's Finest</em> Hotels</h2>
       <p class="section-body fade-in">Our Placement Cell ensures every IIIHM graduate steps into a role that fits their ambition. With 200+ hotel partners across India and globally, we connect you with Marriott, Taj, Hilton, ITC, Oberoi, Hyatt, and many more.</p>
     </div>
-    <div style="background:var(--navy);border-radius:14px;padding:36px;display:flex;flex-direction:column;gap:20px;" class="fade-in">
+    <div style="background:var(--navy);border-radius:14px;padding:36px;display:flex;flex-direction:column;gap:20px;" class="placement-card fade-in">
       <div style="font-family:var(--serif);font-size:1.4rem;color:var(--white);font-weight:400;">Placement Highlights</div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
         <div style="text-align:center;padding:18px;background:rgba(184,148,63,0.1);border-radius:10px;border:1px solid rgba(184,148,63,0.2);">
@@ -2015,9 +2091,6 @@
         <span>Chef &amp; Lecturer | Hospitality Management | Chef & Culinary Arts </span>
       </div>
     </div>
-  </div>
-  <br>
-    <div class="leadership-grid">
     <div class="leader-card fade-in">
       <div class="leader-photo">
 	  <img src="images/UB.jpg" 
@@ -2132,7 +2205,7 @@
         </div>
       </div>
     </div>
-    <div style="background:var(--white);border-radius:14px;padding:36px;border:1px solid var(--border);box-shadow:0 8px 30px rgba(13,27,42,0.06);" class="fade-in">
+    <div style="background:var(--white);border-radius:14px;padding:36px;border:1px solid var(--border);box-shadow:0 8px 30px rgba(13,27,42,0.06);" class="enquiry-card fade-in">
       <h3 style="font-family:var(--serif);font-size:1.4rem;color:var(--navy);margin-bottom:24px;">Send an Enquiry</h3>
       <div style="display:flex;flex-direction:column;gap:16px;">
         <input type="text" placeholder="Full Name" style="width:100%;padding:12px 16px;border:1px solid var(--border);border-radius:8px;font-family:var(--sans);font-size:0.88rem;outline:none;color:var(--navy);background:var(--cream);">
@@ -2535,6 +2608,15 @@
     padding: 6px 14px 10px;
     background: var(--white);
     letter-spacing: 0.02em;
+  }
+  @media (max-width: 768px) {
+    #chat-launcher { right: 16px; bottom: 16px; }
+    #chat-btn { width: 52px; height: 52px; }
+    /* !important: the script sets display on this label */
+    .chat-label-bubble { display: none !important; }
+    #chat-panel { left: 12px; right: 12px; bottom: 80px; width: auto; max-width: none; max-height: calc(100vh - 96px); max-height: calc(100dvh - 96px); }
+    .chat-messages { min-height: 0; }
+    #chat-input::placeholder { font-size: 14px; }
   }
 </style>
 
